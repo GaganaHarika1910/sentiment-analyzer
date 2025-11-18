@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Gradient Sentiment Analyzer</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <div class="gradient-bg"></div>
+
+  <div class="container">
+
+      <h1 class="lux-title">Sentiment Analyzer</h1>
+      <p class="lux-subtitle">Enhanced with AI — Designed with Elegance</p>
+
+      <div class="glass-panel">
+
+        <textarea id="userInput" placeholder="Write something and feel the magic..."></textarea>
+
+        <button id="analyzeBtn" class="lux-button">Analyze</button>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <div id="result" class="result hidden"></div>
+
+        <!-- NEW: Glass Chart Section -->
+        <div id="chartCard" class="chart-card hidden">
+            <canvas id="probChart"></canvas>
+        </div>
+
+      </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
